@@ -1,0 +1,748 @@
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Bella Syahira - E-Commerce Jahit
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&amp;family=Poppins&amp;family=Quicksand&amp;family=Raleway&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Poppins', 'Quicksand', 'Raleway', sans-serif;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Playfair Display', serif;
+    }
+    /* Scroll snap for product images on detail page */
+    .snap-x {
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+    .snap-center {
+      scroll-snap-align: center;
+    }
+  </style>
+ </head>
+ <body class="bg-white text-gray-800">
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center">
+     <a class="text-3xl font-playfair text-rose-600 font-semibold tracking-wide" href="#">
+      Bella Syahira
+     </a>
+     <div class="hidden md:flex space-x-8 font-semibold text-gray-700">
+      <a class="hover:text-rose-500 transition" href="#home">
+       Beranda
+      </a>
+      <a class="hover:text-rose-500 transition" href="#shop">
+       Produk
+      </a>
+      <a class="hover:text-rose-500 transition" href="#about">
+       Tentang Kami
+      </a>
+      <a class="hover:text-rose-500 transition" href="#blog">
+       Blog
+      </a>
+      <a class="hover:text-rose-500 transition" href="#contact">
+       Kontak
+      </a>
+     </div>
+     <div class="md:hidden">
+      <button aria-label="Toggle menu" class="text-rose-600 focus:outline-none focus:ring-2 focus:ring-rose-400" id="menu-btn">
+       <i class="fas fa-bars fa-lg">
+       </i>
+      </button>
+     </div>
+    </div>
+   </div>
+   <div class="hidden md:hidden bg-white border-t border-rose-200" id="mobile-menu">
+    <a class="block px-4 py-3 text-rose-600 font-semibold border-b border-rose-200" href="#home">
+     Beranda
+    </a>
+    <a class="block px-4 py-3 text-rose-600 font-semibold border-b border-rose-200" href="#shop">
+     Produk
+    </a>
+    <a class="block px-4 py-3 text-rose-600 font-semibold border-b border-rose-200" href="#about">
+     Tentang Kami
+    </a>
+    <a class="block px-4 py-3 text-rose-600 font-semibold border-b border-rose-200" href="#blog">
+     Blog
+    </a>
+    <a class="block px-4 py-3 text-rose-600 font-semibold" href="#contact">
+     Kontak
+    </a>
+   </div>
+  </nav>
+  <!-- Hero Banner -->
+  <section class="relative bg-gradient-to-r from-pink-100 via-pink-50 to-pink-100" id="home">
+   <div class="max-w-7xl mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-10">
+    <div class="md:w-1/2 text-center md:text-left">
+     <h1 class="text-4xl md:text-5xl font-playfair font-bold text-rose-600 mb-6 leading-tight">
+      Temukan Jahitan Impianmu Bersama Bella Syahira
+     </h1>
+     <p class="text-lg text-rose-700 mb-8 font-semibold max-w-md mx-auto md:mx-0">
+      Produk jahit berkualitas tinggi dengan desain elegan dan feminin, khusus untukmu.
+     </p>
+     <a class="inline-block bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold px-8 py-3 rounded-full shadow-lg hover:from-rose-600 hover:to-rose-800 transition" href="#shop">
+      Belanja Sekarang
+     </a>
+    </div>
+    <div class="md:w-1/2">
+     <img src="C:\Users\ROG\Downloads\IMG_0873.jpeg" width="600"/>
+    </div>
+   </div>
+  </section>
+  <!-- Kategori Produk -->
+  <section class="max-w-7xl mx-auto px-6 py-16" id="shop">
+   <h2 class="text-3xl font-playfair font-bold text-rose-600 mb-10 text-center">
+    Kategori Produk
+   </h2>
+   <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-center">
+    <a class="group bg-pink-50 rounded-xl p-6 shadow-md hover:shadow-lg transition flex flex-col items-center" href="#shop">
+     <img alt="Ilustrasi kemeja wanita berwarna pink lembut dengan aksen gold, latar belakang putih bersih" class="w-24 h-24 mb-4 rounded-lg object-cover" height="120" loading="lazy" src="https://storage.googleapis.com/a1aa/image/15fff061-b00a-4e57-691b-306c92b07931.jpg" width="120"/>
+     <span class="font-semibold text-rose-600 group-hover:text-rose-800 transition">
+      Kemeja
+     </span>
+    </a>
+    <a class="group bg-pink-50 rounded-xl p-6 shadow-md hover:shadow-lg transition flex flex-col items-center" href="#shop">
+     <img alt="Ilustrasi gaun pengantin warna dusty rose dengan detail renda dan aksen rose gold, latar putih minimalis" class="w-24 h-24 mb-4 rounded-lg object-cover" height="120" loading="lazy" src="https://storage.googleapis.com/a1aa/image/34b1c816-6e23-4865-3b5b-f42736dfc476.jpg" width="120"/>
+     <span class="font-semibold text-rose-600 group-hover:text-rose-800 transition">
+      Gaun Pengantin
+     </span>
+    </a>
+    <a class="group bg-pink-50 rounded-xl p-6 shadow-md hover:shadow-lg transition flex flex-col items-center" href="#shop">
+     <img alt="Ilustrasi seragam wanita berwarna soft pink dengan desain minimalis dan elegan, latar putih bersih" class="w-24 h-24 mb-4 rounded-lg object-cover" height="120" loading="lazy" src="https://storage.googleapis.com/a1aa/image/5ae3ea8f-4001-4c31-a412-5d30a38c3aa9.jpg" width="120"/>
+     <span class="font-semibold text-rose-600 group-hover:text-rose-800 transition">
+      Seragam
+     </span>
+    </a>
+    <a class="group bg-pink-50 rounded-xl p-6 shadow-md hover:shadow-lg transition flex flex-col items-center" href="#shop">
+     <img alt="Ilustrasi celana wanita warna baby pink dengan potongan modern dan aksen gold, latar putih minimalis" class="w-24 h-24 mb-4 rounded-lg object-cover" height="120" loading="lazy" src="https://storage.googleapis.com/a1aa/image/6581686c-674a-4e1b-1c1f-30a80d4f3db8.jpg" width="120"/>
+     <span class="font-semibold text-rose-600 group-hover:text-rose-800 transition">
+      Celana
+     </span>
+    </a>
+    <a class="group bg-pink-50 rounded-xl p-6 shadow-md hover:shadow-lg transition flex flex-col items-center" href="#shop">
+     <img alt="Ilustrasi rok wanita warna dusty rose dengan desain feminin dan aksen rose gold, latar putih bersih" class="w-24 h-24 mb-4 rounded-lg object-cover" height="120" loading="lazy" src="https://storage.googleapis.com/a1aa/image/f9bbab61-40ae-49c3-326c-2b92a3840f23.jpg" width="120"/>
+     <span class="font-semibold text-rose-600 group-hover:text-rose-800 transition">
+      Rok Wanita
+     </span>
+    </a>
+   </div>
+  </section>
+  <!-- Promo Terbaru -->
+  <section class="bg-pink-50 py-16">
+   <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-playfair font-bold text-rose-600 mb-10 text-center">
+     Promo Terbaru
+    </h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10">
+     <div class="bg-white rounded-2xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition">
+      <img alt="Gaun pengantin dusty rose dengan diskon 20 persen, latar putih bersih dan aksen gold" class="rounded-xl mb-4 object-cover w-full max-w-xs" height="300" loading="lazy" src="https://storage.googleapis.com/a1aa/image/e4d1d916-2e23-4222-da8c-96d7ed1bcd38.jpg" width="300"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-xl mb-2">
+       Diskon 20% Gaun Pengantin
+      </h3>
+      <p class="text-rose-600 font-medium mb-4">
+       Dapatkan gaun pengantin elegan dengan harga spesial.
+      </p>
+      <a class="inline-block bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold px-6 py-2 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition" href="#shop">
+       Belanja Sekarang
+      </a>
+     </div>
+     <div class="bg-white rounded-2xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition">
+      <img alt="Kemeja pink elegan dengan tulisan gratis desain custom, latar putih bersih dan aksen rose gold" class="rounded-xl mb-4 object-cover w-full max-w-xs" height="300" loading="lazy" src="https://storage.googleapis.com/a1aa/image/57eda60f-97fe-4883-d7f7-68c4e9e78941.jpg" width="300"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-xl mb-2">
+       Gratis Desain Custom
+      </h3>
+      <p class="text-rose-600 font-medium mb-4">
+       Pesan kemeja dan dapatkan desain sesuai keinginanmu.
+      </p>
+      <a class="inline-block bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold px-6 py-2 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition" href="#shop">
+       Belanja Sekarang
+      </a>
+     </div>
+     <div class="bg-white rounded-2xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition">
+      <img alt="Celana dan rok wanita warna baby pink dan dusty rose dengan diskon 15 persen, latar putih bersih" class="rounded-xl mb-4 object-cover w-full max-w-xs" height="300" loading="lazy" src="https://storage.googleapis.com/a1aa/image/ef31cd24-f9f6-451f-80f9-eb3b6c2db05b.jpg" width="300"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-xl mb-2">
+       Diskon 15% Celana &amp; Rok
+      </h3>
+      <p class="text-rose-600 font-medium mb-4">
+       Tampil feminin dengan celana dan rok pilihan.
+      </p>
+      <a class="inline-block bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold px-6 py-2 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition" href="#shop">
+       Belanja Sekarang
+      </a>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Testimoni Pembeli -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+   <h2 class="text-3xl font-playfair font-bold text-rose-600 mb-10 text-center">
+    Testimoni Pembeli
+   </h2>
+   <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+    <div class="bg-pink-50 rounded-2xl p-8 shadow-md flex flex-col items-center text-center">
+     <img alt="Foto pembeli wanita muda tersenyum dengan latar belakang soft pink dan aksen gold" class="w-24 h-24 rounded-full mb-6 object-cover shadow-md" height="100" loading="lazy" src="https://storage.googleapis.com/a1aa/image/5190f50c-96ea-4c6d-9546-ab32aa6f5185.jpg" width="100"/>
+     <p class="italic text-rose-700 mb-4">
+      "Jahitan Bella Syahira sangat rapi dan desainnya sesuai dengan keinginan saya. Sangat direkomendasikan!"
+     </p>
+     <h3 class="font-semibold text-rose-600">
+      Dewi Anggraini
+     </h3>
+    </div>
+    <div class="bg-pink-50 rounded-2xl p-8 shadow-md flex flex-col items-center text-center">
+     <img alt="Foto pembeli wanita berhijab cantik tersenyum dengan latar belakang dusty rose dan aksen rose gold" class="w-24 h-24 rounded-full mb-6 object-cover shadow-md" height="100" loading="lazy" src="https://storage.googleapis.com/a1aa/image/392a120c-ba03-462c-a809-0fbf3ca2d432.jpg" width="100"/>
+     <p class="italic text-rose-700 mb-4">
+      "Pelayanan cepat dan hasil jahitan sangat memuaskan. Saya suka sekali warna dan modelnya."
+     </p>
+     <h3 class="font-semibold text-rose-600">
+      Siti Nurhaliza
+     </h3>
+    </div>
+    <div class="bg-pink-50 rounded-2xl p-8 shadow-md flex flex-col items-center text-center">
+     <img alt="Foto pembeli wanita muda berambut panjang tersenyum dengan latar belakang baby pink dan aksen gold" class="w-24 h-24 rounded-full mb-6 object-cover shadow-md" height="100" loading="lazy" src="https://storage.googleapis.com/a1aa/image/a69599f3-bb71-4d5f-48be-fb83d3bf3d0a.jpg" width="100"/>
+     <p class="italic text-rose-700 mb-4">
+      "Desainnya aesthetic dan sangat cocok untuk acara formal maupun casual. Terima kasih Bella Syahira!"
+     </p>
+     <h3 class="font-semibold text-rose-600">
+      Lia Putri
+     </h3>
+    </div>
+   </div>
+  </section>
+  <!-- Footer -->
+  <footer class="bg-rose-100 py-10 mt-20">
+   <div class="max-w-7xl mx-auto px-6 text-center text-rose-700 font-semibold">
+    <p>
+     © 2024 Bella Syahira. Semua hak cipta dilindungi.
+    </p>
+    <div class="mt-4 space-x-6 text-2xl">
+     <a aria-label="Instagram" class="hover:text-rose-900 transition" href="https://instagram.com" rel="noopener" target="_blank">
+      <i class="fab fa-instagram">
+      </i>
+     </a>
+     <a aria-label="TikTok" class="hover:text-rose-900 transition" href="https://tiktok.com" rel="noopener" target="_blank">
+      <i class="fab fa-tiktok">
+      </i>
+     </a>
+     <a aria-label="Email" class="hover:text-rose-900 transition" href="mailto:contact@bellasyahira.com">
+      <i class="fas fa-envelope">
+      </i>
+     </a>
+     <a aria-label="WhatsApp" class="hover:text-rose-900 transition" href="https://wa.me/628123456789" rel="noopener" target="_blank">
+      <i class="fab fa-whatsapp">
+      </i>
+     </a>
+    </div>
+   </div>
+  </footer>
+  <!-- Shop Page -->
+  <section class="max-w-7xl mx-auto px-6 py-16" id="shop">
+   <h2 class="text-3xl font-playfair font-bold text-rose-600 mb-10 text-center">
+    Daftar Produk
+   </h2>
+   <div class="flex flex-col md:flex-row md:space-x-8">
+    <!-- Filters -->
+    <aside class="md:w-1/4 mb-10 md:mb-0 bg-pink-50 rounded-xl p-6 shadow-md">
+     <h3 class="font-playfair font-semibold text-rose-700 mb-4 text-lg">
+      Filter Produk
+     </h3>
+     <div class="mb-6">
+      <label class="block font-semibold text-rose-600 mb-2" for="category">
+       Kategori
+      </label>
+      <select class="w-full rounded-md border border-rose-300 p-2 focus:ring-rose-400 focus:border-rose-400" id="category" name="category">
+       <option value="">
+        Semua
+       </option>
+       <option value="kemeja">
+        Kemeja
+       </option>
+       <option value="gaun">
+        Gaun Pengantin
+       </option>
+       <option value="seragam">
+        Seragam
+       </option>
+       <option value="celana">
+        Celana
+       </option>
+       <option value="rok">
+        Rok Wanita
+       </option>
+      </select>
+     </div>
+     <div class="mb-6">
+      <label class="block font-semibold text-rose-600 mb-2" for="price">
+       Harga
+      </label>
+      <select class="w-full rounded-md border border-rose-300 p-2 focus:ring-rose-400 focus:border-rose-400" id="price" name="price">
+       <option value="">
+        Semua
+       </option>
+       <option value="0-100000">
+        0 - 100.000
+       </option>
+       <option value="100001-300000">
+        100.001 - 300.000
+       </option>
+       <option value="300001-500000">
+        300.001 - 500.000
+       </option>
+       <option value="500001+">
+        500.001+
+       </option>
+      </select>
+     </div>
+     <div>
+      <label class="block font-semibold text-rose-600 mb-2" for="color">
+       Warna
+      </label>
+      <select class="w-full rounded-md border border-rose-300 p-2 focus:ring-rose-400 focus:border-rose-400" id="color" name="color">
+       <option value="">
+        Semua
+       </option>
+       <option value="soft-pink">
+        Soft Pink
+       </option>
+       <option value="dusty-rose">
+        Dusty Rose
+       </option>
+       <option value="baby-pink">
+        Baby Pink
+       </option>
+       <option value="putih">
+        Putih
+       </option>
+       <option value="rose-gold">
+        Rose Gold
+       </option>
+      </select>
+     </div>
+    </aside>
+    <!-- Product List -->
+    <div class="md:w-3/4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+     <!-- Product Card 1 -->
+     <div class="bg-pink-50 rounded-2xl shadow-md p-4 flex flex-col">
+      <img alt="Kemeja wanita warna pink lembut dengan aksen gold, desain minimalis dan elegan, latar putih bersih" class="rounded-xl mb-4 object-cover w-full h-64" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/c4b36eb2-8a86-4d9c-caee-504785d153e3.jpg" width="400"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-lg mb-2">
+       Kemeja Pink Elegan
+      </h3>
+      <p class="text-rose-600 font-semibold mb-4">
+       Rp 250.000
+      </p>
+      <button class="mt-auto bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold py-2 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition transform hover:scale-105">
+       Tambah ke Keranjang
+      </button>
+     </div>
+     <!-- Product Card 2 -->
+     <div class="bg-pink-50 rounded-2xl shadow-md p-4 flex flex-col">
+      <img alt="Gaun pengantin warna dusty rose dengan renda dan aksen rose gold, desain elegan dan feminin, latar putih minimalis" class="rounded-xl mb-4 object-cover w-full h-64" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/792f067d-84a1-4cb7-6fa3-d402d14280e2.jpg" width="400"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-lg mb-2">
+       Gaun Pengantin Dusty Rose
+      </h3>
+      <p class="text-rose-600 font-semibold mb-4">
+       Rp 1.500.000
+      </p>
+      <button class="mt-auto bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold py-2 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition transform hover:scale-105">
+       Tambah ke Keranjang
+      </button>
+     </div>
+     <!-- Product Card 3 -->
+     <div class="bg-pink-50 rounded-2xl shadow-md p-4 flex flex-col">
+      <img alt="Seragam wanita warna soft pink dengan desain minimalis dan elegan, latar putih bersih" class="rounded-xl mb-4 object-cover w-full h-64" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/f8c031c8-f78a-4da0-0cf4-b59e44e38aca.jpg" width="400"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-lg mb-2">
+       Seragam Wanita Soft Pink
+      </h3>
+      <p class="text-rose-600 font-semibold mb-4">
+       Rp 350.000
+      </p>
+      <button class="mt-auto bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold py-2 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition transform hover:scale-105">
+       Tambah ke Keranjang
+      </button>
+     </div>
+     <!-- Product Card 4 -->
+     <div class="bg-pink-50 rounded-2xl shadow-md p-4 flex flex-col">
+      <img alt="Celana wanita warna baby pink dengan potongan modern dan aksen gold, latar putih minimalis" class="rounded-xl mb-4 object-cover w-full h-64" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/da0daa7c-361c-43c6-0328-8a939d474e7c.jpg" width="400"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-lg mb-2">
+       Celana Wanita Baby Pink
+      </h3>
+      <p class="text-rose-600 font-semibold mb-4">
+       Rp 300.000
+      </p>
+      <button class="mt-auto bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold py-2 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition transform hover:scale-105">
+       Tambah ke Keranjang
+      </button>
+     </div>
+     <!-- Product Card 5 -->
+     <div class="bg-pink-50 rounded-2xl shadow-md p-4 flex flex-col">
+      <img alt="Rok wanita warna dusty rose dengan desain feminin dan aksen rose gold, latar putih bersih" class="rounded-xl mb-4 object-cover w-full h-64" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/99f4d877-f743-4e5e-2c5c-9466b917071f.jpg" width="400"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-lg mb-2">
+       Rok Wanita Dusty Rose
+      </h3>
+      <p class="text-rose-600 font-semibold mb-4">
+       Rp 280.000
+      </p>
+      <button class="mt-auto bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold py-2 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition transform hover:scale-105">
+       Tambah ke Keranjang
+      </button>
+     </div>
+     <!-- Product Card 6 -->
+     <div class="bg-pink-50 rounded-2xl shadow-md p-4 flex flex-col">
+      <img alt="Blouse wanita warna pink soft dengan detail renda dan aksen gold, latar putih minimalis" class="rounded-xl mb-4 object-cover w-full h-64" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/d647be23-9609-429c-9088-4453f45e65fe.jpg" width="400"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-lg mb-2">
+       Blouse Pink Soft
+      </h3>
+      <p class="text-rose-600 font-semibold mb-4">
+       Rp 220.000
+      </p>
+      <button class="mt-auto bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold py-2 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition transform hover:scale-105">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Detail Produk -->
+  <section class="max-w-7xl mx-auto px-6 py-16" id="product-detail">
+   <div class="flex flex-col md:flex-row gap-10">
+    <!-- Image Gallery -->
+    <div class="md:w-1/2">
+     <div class="flex overflow-x-auto snap-x space-x-4 rounded-3xl shadow-lg">
+      <img alt="Detail gambar produk gaun dusty rose dengan aksen rose gold, latar putih minimalis" class="snap-center rounded-3xl object-cover w-96 h-96 flex-shrink-0" height="600" loading="lazy" src="https://storage.googleapis.com/a1aa/image/a6efd39f-b34b-4fe1-8a68-017ac3d7d69b.jpg" width="600"/>
+      <img alt="Detail gambar produk gaun dusty rose dari sisi samping dengan aksen renda dan rose gold" class="snap-center rounded-3xl object-cover w-96 h-96 flex-shrink-0" height="600" loading="lazy" src="https://storage.googleapis.com/a1aa/image/ce0920e5-9654-4b13-be57-990902780303.jpg" width="600"/>
+      <img alt="Detail gambar produk gaun dusty rose dengan close up aksen renda dan bordir rose gold" class="snap-center rounded-3xl object-cover w-96 h-96 flex-shrink-0" height="600" loading="lazy" src="https://storage.googleapis.com/a1aa/image/95bcca25-ff36-4ad3-9b85-6b0c67fe9db2.jpg" width="600"/>
+     </div>
+    </div>
+    <!-- Product Info -->
+    <div class="md:w-1/2 flex flex-col">
+     <h2 class="text-4xl font-playfair font-bold text-rose-600 mb-4">
+      Gaun Pengantin Dusty Rose
+     </h2>
+     <p class="text-rose-700 font-semibold text-2xl mb-6">
+      Rp 1.500.000
+     </p>
+     <p class="text-rose-700 mb-6 leading-relaxed">
+      Gaun pengantin warna dusty rose dengan detail renda dan aksen rose gold yang elegan dan feminin. Cocok untuk hari istimewa Anda dengan sentuhan mewah dan minimalis.
+     </p>
+     <div class="mb-6">
+      <label class="block font-semibold text-rose-600 mb-2" for="color-variant">
+       Pilih Warna / Varian
+      </label>
+      <select class="w-full rounded-md border border-rose-300 p-2 focus:ring-rose-400 focus:border-rose-400" id="color-variant" name="color-variant">
+       <option value="dusty-rose">
+        Dusty Rose
+       </option>
+       <option value="soft-pink">
+        Soft Pink
+       </option>
+       <option value="baby-pink">
+        Baby Pink
+       </option>
+      </select>
+     </div>
+     <div class="flex space-x-4 mb-8">
+      <button class="flex-1 bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold py-3 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition transform hover:scale-105">
+       Beli Sekarang
+      </button>
+      <button aria-label="Tambah ke Wishlist" class="flex-1 border border-rose-400 text-rose-600 font-semibold py-3 rounded-full shadow hover:bg-rose-100 transition flex items-center justify-center space-x-2">
+       <i class="fas fa-heart">
+       </i>
+       <span>
+        Wishlist
+       </span>
+      </button>
+     </div>
+     <!-- Review Pengguna -->
+     <div>
+      <h3 class="text-2xl font-playfair font-semibold text-rose-600 mb-6">
+       Review Pengguna
+      </h3>
+      <div class="space-y-6 max-h-64 overflow-y-auto pr-4">
+       <div class="bg-pink-50 rounded-xl p-4 shadow-sm">
+        <div class="flex items-center space-x-4 mb-2">
+         <img alt="Foto pengguna wanita muda tersenyum dengan latar soft pink dan aksen gold" class="w-12 h-12 rounded-full object-cover shadow" height="60" loading="lazy" src="https://storage.googleapis.com/a1aa/image/81eecf8b-4222-41b0-1a5b-78006edeabf8.jpg" width="60"/>
+         <div>
+          <p class="font-semibold text-rose-700">
+           Nina Rahma
+          </p>
+          <div class="text-yellow-400">
+           <i class="fas fa-star">
+           </i>
+           <i class="fas fa-star">
+           </i>
+           <i class="fas fa-star">
+           </i>
+           <i class="fas fa-star">
+           </i>
+           <i class="fas fa-star-half-alt">
+           </i>
+          </div>
+         </div>
+        </div>
+        <p class="text-rose-700 italic">
+         "Gaunnya sangat cantik dan nyaman dipakai. Jahitan rapi dan sesuai ekspektasi."
+        </p>
+       </div>
+       <div class="bg-pink-50 rounded-xl p-4 shadow-sm">
+        <div class="flex items-center space-x-4 mb-2">
+         <img alt="Foto pengguna wanita berhijab cantik tersenyum dengan latar dusty rose dan aksen rose gold" class="w-12 h-12 rounded-full object-cover shadow" height="60" loading="lazy" src="https://storage.googleapis.com/a1aa/image/a7e2afa5-1738-41a2-9a3a-94f4f48e5d97.jpg" width="60"/>
+         <div>
+          <p class="font-semibold text-rose-700">
+           Maya Sari
+          </p>
+          <div class="text-yellow-400">
+           <i class="fas fa-star">
+           </i>
+           <i class="fas fa-star">
+           </i>
+           <i class="fas fa-star">
+           </i>
+           <i class="fas fa-star">
+           </i>
+           <i class="fas fa-star">
+           </i>
+          </div>
+         </div>
+        </div>
+        <p class="text-rose-700 italic">
+         "Pelayanan cepat dan hasil jahitan sangat memuaskan. Saya suka sekali warna dan modelnya."
+        </p>
+       </div>
+       <div class="bg-pink-50 rounded-xl p-4 shadow-sm">
+        <div class="flex items-center space-x-4 mb-2">
+         <img alt="Foto pengguna wanita muda berambut panjang tersenyum dengan latar baby pink dan aksen gold" class="w-12 h-12 rounded-full object-cover shadow" height="60" loading="lazy" src="https://storage.googleapis.com/a1aa/image/cfb85902-57d1-4681-958d-71f7bc4493b4.jpg" width="60"/>
+         <div>
+          <p class="font-semibold text-rose-700">
+           Rina Putri
+          </p>
+          <div class="text-yellow-400">
+           <i class="fas fa-star">
+           </i>
+           <i class="fas fa-star">
+           </i>
+           <i class="fas fa-star">
+           </i>
+           <i class="fas fa-star-half-alt">
+           </i>
+           <i class="far fa-star">
+           </i>
+          </div>
+         </div>
+        </div>
+        <p class="text-rose-700 italic">
+         "Desainnya aesthetic dan sangat cocok untuk acara formal maupun casual. Terima kasih Bella Syahira!"
+        </p>
+       </div>
+      </div>
+     </div>
+     <!-- Rekomendasi Produk Serupa -->
+     <div class="mt-12">
+      <h3 class="text-2xl font-playfair font-semibold text-rose-600 mb-6">
+       Rekomendasi Produk Serupa
+      </h3>
+      <div class="grid grid-cols-2 gap-6">
+       <div class="bg-pink-50 rounded-2xl shadow-md p-4 flex flex-col">
+        <img alt="Gaun soft pink elegan dengan aksen gold, latar putih minimalis" class="rounded-xl mb-4 object-cover w-full h-48" height="300" loading="lazy" src="https://storage.googleapis.com/a1aa/image/84077f81-d815-46d4-ba38-f5098a8cc62e.jpg" width="300"/>
+        <h4 class="font-playfair font-semibold text-rose-700 mb-1">
+         Gaun Soft Pink Elegan
+        </h4>
+        <p class="text-rose-600 font-semibold mb-2">
+         Rp 1.400.000
+        </p>
+        <button class="bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold py-2 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition">
+         Tambah ke Keranjang
+        </button>
+       </div>
+       <div class="bg-pink-50 rounded-2xl shadow-md p-4 flex flex-col">
+        <img alt="Gaun baby pink minimalis dengan aksen rose gold, latar putih bersih" class="rounded-xl mb-4 object-cover w-full h-48" height="300" loading="lazy" src="https://storage.googleapis.com/a1aa/image/d8f12588-90f8-4eb4-50b3-66defcf9d94e.jpg" width="300"/>
+        <h4 class="font-playfair font-semibold text-rose-700 mb-1">
+         Gaun Baby Pink Minimalis
+        </h4>
+        <p class="text-rose-600 font-semibold mb-2">
+         Rp 1.350.000
+        </p>
+        <button class="bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold py-2 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition">
+         Tambah ke Keranjang
+        </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Tentang Kami -->
+  <section class="bg-pink-50 py-16" id="about">
+   <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-playfair font-bold text-rose-600 mb-10 text-center">
+     Tentang Kami
+    </h2>
+    <div class="max-w-4xl mx-auto text-center text-rose-700 mb-12">
+     <p class="mb-6 text-lg leading-relaxed">
+      Bella Syahira hadir untuk menemani perempuan tampil percaya diri dengan aman dan terjangkau. Kami mengutamakan kualitas jahitan dan desain yang feminin, elegan, serta sesuai tren masa kini.
+     </p>
+     <p class="mb-6 text-lg leading-relaxed">
+      Visi kami adalah menjadi brand jahit terpercaya yang selalu memberikan sentuhan mewah dan minimalis untuk setiap produk yang kami buat.
+     </p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-10 max-w-5xl mx-auto">
+     <div class="flex flex-col items-center">
+      <img alt="Foto founder Bella Syahira wanita muda dengan latar belakang dusty rose dan aksen gold" class="rounded-full shadow-lg mb-4 object-cover w-48 h-48" height="200" loading="lazy" src="https://storage.googleapis.com/a1aa/image/bad7e856-b447-4e76-241a-9953bbb0460e.jpg" width="200"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-xl">
+       Bella Syahira
+      </h3>
+      <p class="text-rose-600 font-medium">
+       Founder &amp; Designer
+      </p>
+     </div>
+     <div class="flex flex-col items-center">
+      <img alt="Foto tim desainer wanita muda dengan latar soft pink dan aksen rose gold" class="rounded-full shadow-lg mb-4 object-cover w-48 h-48" height="200" loading="lazy" src="https://storage.googleapis.com/a1aa/image/c2848c4e-af83-4a3c-14ce-5dfc9aef3161.jpg" width="200"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-xl">
+       Tim Desainer
+      </h3>
+      <p class="text-rose-600 font-medium">
+       Ahli desain dan jahit profesional
+      </p>
+     </div>
+     <div class="flex flex-col items-center">
+      <img alt="Foto tim produksi wanita muda dengan latar baby pink dan aksen gold" class="rounded-full shadow-lg mb-4 object-cover w-48 h-48" height="200" loading="lazy" src="https://storage.googleapis.com/a1aa/image/d2f5c43a-ad87-4f42-4360-fdaafe788a1f.jpg" width="200"/>
+      <h3 class="font-playfair font-semibold text-rose-700 text-xl">
+       Tim Produksi
+      </h3>
+      <p class="text-rose-600 font-medium">
+       Jahit dan finishing berkualitas tinggi
+      </p>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Blog -->
+  <section class="max-w-7xl mx-auto px-6 py-16" id="blog">
+   <h2 class="text-3xl font-playfair font-bold text-rose-600 mb-10 text-center">
+    Blog
+   </h2>
+   <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+    <article class="bg-pink-50 rounded-2xl shadow-md p-6 flex flex-col">
+     <img alt="Ilustrasi tips makeup natural untuk acara formal dengan warna soft pink dan aksen gold" class="rounded-xl mb-4 object-cover w-full h-48" height="250" loading="lazy" src="https://storage.googleapis.com/a1aa/image/bbf78b0d-c212-46c1-5806-19dda279017c.jpg" width="400"/>
+     <h3 class="font-playfair font-semibold text-rose-700 text-xl mb-2">
+      Tips Makeup Natural untuk Acara Formal
+     </h3>
+     <p class="text-rose-600 flex-grow">
+      Pelajari cara makeup natural yang cocok untuk melengkapi penampilanmu di acara formal dengan sentuhan warna pink lembut.
+     </p>
+     <a class="mt-4 text-rose-600 font-semibold hover:underline self-start" href="#blog">
+      Baca Selengkapnya →
+     </a>
+    </article>
+    <article class="bg-pink-50 rounded-2xl shadow-md p-6 flex flex-col">
+     <img alt="Ilustrasi review gaun pengantin dusty rose dengan aksen rose gold dan latar putih minimalis" class="rounded-xl mb-4 object-cover w-full h-48" height="250" loading="lazy" src="https://storage.googleapis.com/a1aa/image/29286d14-c9d6-4d48-cc51-e633903cf916.jpg" width="400"/>
+     <h3 class="font-playfair font-semibold text-rose-700 text-xl mb-2">
+      Review Gaun Pengantin Dusty Rose
+     </h3>
+     <p class="text-rose-600 flex-grow">
+      Simak review lengkap dari pelanggan kami tentang gaun pengantin dusty rose yang elegan dan nyaman dipakai.
+     </p>
+     <a class="mt-4 text-rose-600 font-semibold hover:underline self-start" href="#blog">
+      Baca Selengkapnya →
+     </a>
+    </article>
+    <article class="bg-pink-50 rounded-2xl shadow-md p-6 flex flex-col">
+     <img alt="Ilustrasi tutorial look of the day dengan gaun pink dan aksen gold, latar putih minimalis" class="rounded-xl mb-4 object-cover w-full h-48" height="250" loading="lazy" src="https://storage.googleapis.com/a1aa/image/ef7e034c-835d-4f94-595d-ec04ff3d6ffc.jpg" width="400"/>
+     <h3 class="font-playfair font-semibold text-rose-700 text-xl mb-2">
+      Tutorial Look of The Day dengan Gaun Pink
+     </h3>
+     <p class="text-rose-600 flex-grow">
+      Ikuti tutorial mudah untuk tampil cantik dan percaya diri dengan gaun pink favoritmu dari Bella Syahira.
+     </p>
+     <a class="mt-4 text-rose-600 font-semibold hover:underline self-start" href="#blog">
+      Baca Selengkapnya →
+     </a>
+    </article>
+   </div>
+  </section>
+  <!-- Kontak -->
+  <section class="bg-pink-50 py-16" id="contact">
+   <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-3xl font-playfair font-bold text-rose-600 mb-10 text-center">
+     Kontak Kami
+    </h2>
+    <form action="#" class="bg-white rounded-2xl shadow-lg p-8 max-w-3xl mx-auto space-y-6" method="POST" novalidate="">
+     <div>
+      <label class="block text-rose-700 font-semibold mb-2" for="name">
+       Nama Lengkap
+      </label>
+      <input class="w-full border border-rose-300 rounded-md p-3 focus:ring-rose-400 focus:border-rose-400" id="name" name="name" placeholder="Masukkan nama lengkap Anda" required="" type="text"/>
+     </div>
+     <div>
+      <label class="block text-rose-700 font-semibold mb-2" for="email">
+       Email
+      </label>
+      <input class="w-full border border-rose-300 rounded-md p-3 focus:ring-rose-400 focus:border-rose-400" id="email" name="email" placeholder="Masukkan email Anda" required="" type="email"/>
+     </div>
+     <div>
+      <label class="block text-rose-700 font-semibold mb-2" for="message">
+       Pesan
+      </label>
+      <textarea class="w-full border border-rose-300 rounded-md p-3 focus:ring-rose-400 focus:border-rose-400" id="message" name="message" placeholder="Tulis pesan Anda di sini" required="" rows="5"></textarea>
+     </div>
+     <button class="bg-gradient-to-r from-rose-400 to-rose-600 text-white font-semibold py-3 rounded-full shadow hover:from-rose-600 hover:to-rose-800 transition w-full" type="submit">
+      Kirim Pesan
+     </button>
+    </form>
+    <div class="mt-12 max-w-3xl mx-auto text-rose-700 font-semibold space-y-4 text-center">
+     <p>
+      <i class="fas fa-envelope mr-2">
+      </i>
+      mariaulpah2507@gmail.com
+     </p>
+     <p>
+      <i class="fab fa-whatsapp mr-2">
+      </i>
+      +62 821-5027-2856
+     </p>
+     <div class="flex justify-center space-x-8 text-3xl mt-4">
+      <a aria-label="Instagram" class="hover:text-rose-900 transition" href="https://www.instagram.com/ulfah_bellas?igsh=MWtia3l2cWZtbDluNA==" rel="noopener" target="_blank">
+       <i class="fab fa-instagram">
+       </i>
+      </a>
+      <a aria-label="TikTok" class="hover:text-rose-900 transition" href="https://www.tiktok.com/@bella_raffa?_t=ZS-8zUWvhHQMQz&_r=1" rel="noopener" target="_blank">
+       <i class="fab fa-tiktok">
+       </i>
+      </a>
+      <a aria-label="Email" class="hover:text-rose-900 transition" href="mariaulpah2507@gmail.com">
+       <i class="fas fa-envelope">
+       </i>
+      </a>
+      <a aria-label="WhatsApp" class="hover:text-rose-900 transition" href="https://wa.me/6282150272856" rel="noopener" target="_blank">
+       <i class="fab fa-whatsapp">
+       </i>
+      </a>
+     </div>
+    </div>
+   <!-- Google Map Samarinda -->
+   <div class="mt-16 rounded-3xl overflow-hidden shadow-lg max-w-4xl mx-auto">
+    <iframe allowfullscreen="" class="w-full h-96" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1255.3092566998885!2d117.1674084284645!3d-0.400450227967655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df6774367f709a9%3A0x8fd128474ba825da!2sRumah%20Jahit%20Syahira!5e0!3m2!1sid!2sid!4v1757133834693!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </iframe>
+   </div>
+  </div>
+ </section>
+ <footer class="bg-white border-t border-rose-200 py-6 mt-12">
+  <div class="max-w-7xl mx-auto px-6 text-center text-rose-400 font-semibold">
+   © 2024 Bella Syahira. All rights reserved.
+  </div>
+ </footer>
+ <script>
+  const menuBtn = document.getElementById('menu-btn');
+   const mobileMenu = document.getElementById('mobile-menu');
+
+   menuBtn.addEventListener('click', () => {
+     mobileMenu.classList.toggle('hidden');
+   });
+ </script>
+</body>
+</html>
